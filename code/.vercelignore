@@ -1,0 +1,14 @@
+# Never upload secrets, models or local runtimes to Vercel (frontend only).
+.env*
+!.env.example
+.venv/
+node_modules/
+.next/
+out/
+models/
+device/
+worker/
+scripts/
+supabase/
+tests/
+__pycache__/
